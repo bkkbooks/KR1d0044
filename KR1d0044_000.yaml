@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1d0044/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書經部四
+  hash: sha256:753fed3570de885feea2655f2afda2dcac3de78d0edd6607684749ed59d8b745
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1d0044_WYG_000-1a, image: WYG0109/WYG0109-0499a.png}
+body:
+  text: 禮經本義禮類二儀禮之屬提要臣等謹案禮經本義十七卷國朝蔡德晉撰德晉字敬齊無錫人是書前十六卷皆本經第十七卷附吳澄所輯逸禮八篇皆引宋元明以來諸家之說與注疏互相參證其中引據蹖駁者如士冠記文白屨以魁柎之鄭注魁蜃蛤柎注也蓋以蛤灰柎注於屨取其潔素說文所云魁蛤是其確證乃引萬充宗之說謂魁以木為之明時巾帽以木為範名曰魁頭蓋本於此殊不免杜撰無稽如是之類頗失决擇然如士冠禮經文曰即筵坐櫛設笄敖繼公以為固冠之笄德晉則謂笄有二種一是髻內安髮之笄一是笄冕固冠之笄此未加冠明是安髮之笄繼公所說為誤則亦頗辨析精密為前儒所未及於經義深為有禆也乾隆四十四年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:67b1843a9565a8e1ba90606342ed198c7e36eed5e7d97c3abe8c9672e465ec00
+metadata:
+  title: 禮經本義
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:09:31.105418'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR1d0044/KR1d0044_000.txt
+hash: sha256:0748ebabac8f046ac4cf2400b28704dfc9d5068bf2f9f1372c937c7a2e0d300b

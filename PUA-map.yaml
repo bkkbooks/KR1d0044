@@ -1,0 +1,10 @@
+text_id: KR1d0044
+total_unique: 6
+total_occurrences: 20
+entries:
+- {kr: KR0221, char: 􅃝, codepoint: U+1050DD, count: 2}
+- {kr: KR0239, char: 􅃯, codepoint: U+1050EF, count: 1}
+- {kr: KR0362, char: 􅅪, codepoint: U+10516A, count: 1}
+- {kr: KR0387, char: 􅆃, codepoint: U+105183, count: 2}
+- {kr: KR1297, char: 􅔑, codepoint: U+105511, count: 2}
+- {kr: KR1951, char: 􅞟, codepoint: U+10579F, count: 12}
